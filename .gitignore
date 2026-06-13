@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[oc]
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+wheels/
+*.egg-info
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+*.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+backend/__pycache__/
+backend/*.pyc
+uv.lock
+
+# Logs
+*.log
+logs/
+
+# Next.js (frontend)
+.next/
+node_modules/
+out/
+build/
+.next/
+next-env.d.ts
+
+# Dependencies
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Testing
+coverage/
+.nyc_output
+
+# Misc
+.cache/
+temp/
+tmp/

@@ -1,0 +1,17 @@
+[project]
+name = "env-el"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.136.3",
+    "groq>=1.4.0",
+    "numpy>=2.4.6",
+    "openai>=2.41.1",
+    "pandas>=3.0.3",
+    "python-dotenv>=1.2.2",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.0",
+    "streamlit>=1.58.0",
+]
