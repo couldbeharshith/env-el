@@ -68,6 +68,40 @@ export default function Home() {
       </header>
 
       <main className="max-w-7xl mx-auto px-8 py-12">
+        {/* Quick Location Buttons */}
+        <section className="mb-8">
+          <div className="flex items-center justify-center gap-4 flex-wrap">
+            <span className="text-sm font-semibold text-gray-400 uppercase tracking-wider">Quick Locations:</span>
+            <button
+              onClick={() => {
+                setLatitude('12.92');
+                setLongitude('77.50');
+              }}
+              className="px-6 py-3 bg-gray-800 hover:bg-gray-700 border border-gray-700 hover:border-blue-600 rounded-xl text-base text-gray-300 font-medium transition-all"
+            >
+              RVCE,  Bengaluru
+            </button>
+            <button
+              onClick={() => {
+                setLatitude('27.65');
+                setLongitude('71.31');
+              }}
+              className="px-6 py-3 bg-gray-800 hover:bg-gray-700 border border-gray-700 hover:border-orange-600 rounded-xl text-base text-gray-300 font-medium transition-all"
+            >
+              Thar Desert, Rajasthan
+            </button>
+            <button
+              onClick={() => {
+                setLatitude('-71.98');
+                setLongitude('38.67');
+              }}
+              className="px-6 py-3 bg-gray-800 hover:bg-gray-700 border border-gray-700 hover:border-cyan-600 rounded-xl text-base text-gray-300 font-medium transition-all"
+            >
+              Antarctica, South Pole
+            </button>
+          </div>
+        </section>
+
         {/* Input Section */}
         <section className="mb-12">
           <div className="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-3xl p-8 shadow-2xl">

@@ -12,7 +12,7 @@ def get_llm_explanation(top_choice: str, features: dict, scores: dict) -> str:
     try:
         client = Groq(api_key=GROQ_API_KEY)
         
-        prompt = f"""Write ONE short sentence explaining why {top_choice} energy is suitable for this location.
+        prompt = f"""Write ONE or TWO short sentence explaining why {top_choice} energy is suitable for this location.
 
 Location data:
 - Solar Irradiance: {features['solar_irradiance']} kWh/m²/day
@@ -21,9 +21,9 @@ Location data:
 - Cloud Cover: {features['cloud_proxy']} mm
 
 Be positive, direct, and conversational. Focus only on why {top_choice} works well here.
-Keep it under 20 words.
+Keep it atleast 30 words and under 60 words.
 
-Example: "Strong solar irradiance and low cloud cover make this location ideal for solar panels."
+Example: "Strong solar irradiance and low cloud cover make this location ideal for solar panels and ..."
 """
         
         chat_completion = client.chat.completions.create(
